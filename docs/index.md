@@ -27,12 +27,12 @@ That writes `font.fhf-14-mono.ttf` — the same font, hinted for 14 pixels per e
 
 The `--mode` flag chooses which FreeType target drives the hinting:
 
-| Mode | FreeType target | Good for |
-|------|-----------------|----------|
-| `lcd` (default) | horizontal LCD | subpixel-rendered screens |
-| `lcdv` | vertical LCD | rotated LCD panels |
-| `mono` | 1-bit | bilevel / low-resolution output |
-| `light` | light autohint | gentle vertical-only fitting |
+| Mode            | FreeType target | Good for                        |
+| --------------- | --------------- | ------------------------------- |
+| `lcd` (default) | horizontal LCD  | subpixel-rendered screens       |
+| `lcdv`          | vertical LCD    | rotated LCD panels              |
+| `mono`          | 1-bit           | bilevel / low-resolution output |
+| `light`         | light autohint  | gentle vertical-only fitting    |
 
 ## A caveat worth reading
 

@@ -21,11 +21,11 @@ redundant; the shapes already sit where the hinter would put them.
 1. **Make CFF/OTF trustworthy.** The `draw_glyph_to_ps_glyph()` CharString
    round-trip is the weak point. Fix indexing, then add CFF fixtures and drop
    the experimental warning.
-2. **Variable fonts.** `set_var_location()` exists but is untested and has no CLI
+1. **Variable fonts.** `set_var_location()` exists but is untested and has no CLI
    surface. Add an `--instance` flag and test against a real variable font.
-3. **Ergonomics.** `--verbose`/`--quiet`, batch globbing with `--output-dir`,
+1. **Ergonomics.** `--verbose`/`--quiet`, batch globbing with `--output-dir`,
    and defaulting output next to the input rather than the working directory.
-4. **Docs and release.** Ship the `docs/` site on GitHub Pages; move PyPI
+1. **Docs and release.** Ship the `docs/` site on GitHub Pages; move PyPI
    publishing to trusted publishing (OIDC) so no token is needed.
 
 See `TODO.md` for the itemized list and `CHANGELOG.md` for what has shipped.

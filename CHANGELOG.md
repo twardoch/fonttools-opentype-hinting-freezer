@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Fixed
+
 - **Import crash (regression in v1.0.0/v1.0.1):** the package could not be
   imported at all. Class and function annotations referenced typing names
   (`Mapping`, `Any`, `Optional`, ...) that were never imported, and the CLI
@@ -17,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `renderModeFlags`, so any run raised `NameError`. Unified to `RENDER_MODE_FLAGS`.
 
 ### Added
+
 - Input validation in `freezehinting()`: a non-positive `ppm` and an unknown
   `--mode` now raise a clear `ValueError` instead of silently doing the wrong
   thing (zero ppm previously fell back to the em size; a bad mode fell back to
@@ -29,6 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   now correctly placed under `.github/workflows/`.
 
 ### Changed
+
 - `from freetype import *` replaced with explicit imports of the names used,
   clearing the star-import lint and type-check gaps.
 - Type annotations modernized to built-in generics and `X | None`; `__version__`
@@ -36,6 +39,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `mypy` target raised to 3.10 (the tool no longer supports a 3.9 target).
 
 ### Removed
+
 - `setup.py` (packaging fully handled by `pyproject.toml` + hatch-vcs).
 - Stale scaffolding files: `llms.txt`, `IMPLEMENTATION_SUMMARY.md`,
   `REFACTOR_SPLITTING.md`, `REFACTOR_FILELIST.txt`, `GITHUB_WORKFLOWS_SETUP.md`,
@@ -50,6 +54,7 @@ next release.
 ## [0.1.0] - 2022-01-14
 
 ### Added
+
 - Initial release of OpenType Hinting Freezer
 - Core functionality to freeze TrueType hinting at specific PPM sizes
 - Command-line interface `pyfthintfreeze`
@@ -59,6 +64,7 @@ next release.
 - TrueType Collection (TTC) support
 - Apache 2.0 license
 
-[Unreleased]: https://github.com/twardoch/fonttools-opentype-hinting-freezer/compare/v1.0.1...HEAD
-[1.0.0] - [1.0.1]: https://github.com/twardoch/fonttools-opentype-hinting-freezer/compare/v0.1.0...v1.0.1
-[0.1.0]: https://github.com/twardoch/fonttools-opentype-hinting-freezer/releases/tag/v0.1.0
+[1.0.0] - \[1.0.1\]: https://github.com/twardoch/fonttools-opentype-hinting-freezer/compare/v0.1.0...v1.0.1
+\[0.1.0\]: https://github.com/twardoch/fonttools-opentype-hinting-freezer/releases/tag/v0.1.0
+
+[unreleased]: https://github.com/twardoch/fonttools-opentype-hinting-freezer/compare/v1.0.1...HEAD

@@ -12,13 +12,13 @@ nav_order: 2
 pyfthintfreeze FONTPATH [--out=PATH] [--ppm=N] [--subfont=N] [--mode=MODE]
 ```
 
-| Flag | Meaning | Default |
-|------|---------|---------|
-| `FONTPATH` | Path to a TTF, OTF, or TTC file | required |
-| `--out` | Output path | `<stem>.fhf-<ppm>-<mode><suffix>` in the current directory |
-| `--ppm` | Pixels per em to hint at | the font's units-per-em |
-| `--subfont` | Subfont index inside a TTC | `0` |
-| `--mode` | `lcd`, `lcdv`, `mono`, or `light` | `lcd` |
+| Flag        | Meaning                           | Default                                                    |
+| ----------- | --------------------------------- | ---------------------------------------------------------- |
+| `FONTPATH`  | Path to a TTF, OTF, or TTC file   | required                                                   |
+| `--out`     | Output path                       | `<stem>.fhf-<ppm>-<mode><suffix>` in the current directory |
+| `--ppm`     | Pixels per em to hint at          | the font's units-per-em                                    |
+| `--subfont` | Subfont index inside a TTC        | `0`                                                        |
+| `--mode`    | `lcd`, `lcdv`, `mono`, or `light` | `lcd`                                                      |
 
 Examples:
 

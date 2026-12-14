@@ -10,9 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = "Apache-2.0"
 keywords = ["fonts", "opentype", "hinting"]
-authors = [
-  { name = "Adam Twardoch", email = "adam+github@twardoch.com" },
-]
+authors = [{ name = "Adam Twardoch", email = "adam+github@twardoch.com" }]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
@@ -26,11 +24,7 @@ classifiers = [
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
 ]
-dependencies = [
-  "fire>=0.3.1",
-  "fontTools>=4.38.0",
-  "freetype-py>=2.3.0",
-]
+dependencies = ["fire>=0.3.1", "fontTools>=4.38.0", "freetype-py>=2.3.0"]
 
 [project.urls]
 Homepage = "https://github.com/twardoch/fonttools-opentype-hinting-freezer"
@@ -46,11 +40,7 @@ source = "vcs"
 path = "opentype_hinting_freezer/__init__.py"
 
 [tool.hatch.build.targets.sdist]
-exclude = [
-  "/.github",
-  "/.gitignore",
-  "/assets",
-]
+exclude = ["/.github", "/.gitignore", "/assets"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["opentype_hinting_freezer"]
@@ -63,7 +53,7 @@ dev = [
   "pre-commit",
   "pytest",
   "pytest-cov",
-  "psutil",  # For performance tests
+  "psutil",     # For performance tests
 ]
 
 [tool.hatch.envs.default]
@@ -71,8 +61,8 @@ skip-install = true
 dependencies = [
   "ruff",
   "mypy",
-  "pytest",       # Added pytest
-  "pytest-cov",   # Added pytest-cov
+  "pytest",     # Added pytest
+  "pytest-cov", # Added pytest-cov
   "pre-commit",
 ]
 features = ["dev"] # Install the 'dev' extras into the default hatch env
@@ -94,40 +84,46 @@ build = "hatch build"
 
 # Cleaning (optional, but good practice)
 clean = [
-    "rm -rf ./*.egg-info",
-    "rm -rf ./.eggs",
-    "rm -rf ./dist",
-    "rm -rf ./.mypy_cache",
-    "rm -rf ./.pytest_cache",
-    "rm -rf ./htmlcov",
-    "rm -rf ./.ruff_cache",
-    "find . -name '*.pyc' -delete",
-    "find . -name '__pycache__' -type d -delete",
+  "rm -rf ./*.egg-info",
+  "rm -rf ./.eggs",
+  "rm -rf ./dist",
+  "rm -rf ./.mypy_cache",
+  "rm -rf ./.pytest_cache",
+  "rm -rf ./htmlcov",
+  "rm -rf ./.ruff_cache",
+  "find . -name '*.pyc' -delete",
+  "find . -name '__pycache__' -type d -delete",
 ]
 
 # Combined checks (useful for CI or pre-commit)
-check = ["hatch run format", "hatch run lint", "hatch run typecheck", "hatch run test-fast"]
+check = [
+  "hatch run format",
+  "hatch run lint",
+  "hatch run typecheck",
+  "hatch run test-fast",
+]
 # For a full local CI check including build:
 # ci-check = ["hatch run check", "hatch run build"]
 
 # Ruff configuration
 [tool.ruff.lint]
 select = [
-    "E",  # pycodestyle errors
-    "W",  # pycodestyle warnings
-    "F",  # Pyflakes
-    "I",  # isort
-    "C90", # mccabe complexity
-    "N", # pep8-naming
-    "UP", # pyupgrade
-    "B", # flake8-bugbear
-    "A", # flake8-builtins
-    "SIM", # flake8-simplify
-    "TID", # flake8-tidy-imports
-    "ARG", # flake8-unused-arguments
-    "RUF", # Ruff-specific rules
+  "E",   # pycodestyle errors
+  "W",   # pycodestyle warnings
+  "F",   # Pyflakes
+  "I",   # isort
+  "C90", # mccabe complexity
+  "N",   # pep8-naming
+  "UP",  # pyupgrade
+  "B",   # flake8-bugbear
+  "A",   # flake8-builtins
+  "SIM", # flake8-simplify
+  "TID", # flake8-tidy-imports
+  "ARG", # flake8-unused-arguments
+  "RUF", # Ruff-specific rules
 ]
-ignore = [] # Start with no ignores, E501 (line too long) will be handled by formatter
+ignore = [
+] # Start with no ignores, E501 (line too long) will be handled by formatter
 
 [tool.ruff]
 line-length = 88
@@ -150,9 +146,7 @@ known-first-party = ["opentype_hinting_freezer"]
 minversion = "6.0"
 addopts = "-ra -q --strict-markers"
 testpaths = ["tests"]
-markers = [
-    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
-]
+markers = ["slow: marks tests as slow (deselect with '-m \"not slow\"')"]
 
 # This was previously under [tool.hatch.metadata.hooks.vcs]
 # For hatch-vcs, the configuration for writing the version to a file
